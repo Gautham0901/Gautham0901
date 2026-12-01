@@ -1,32 +1,41 @@
-## Hi there 👋
+```
+IKJ56455I GAUTHAM0901 LOGON IN PROGRESS
+READY
+```
 
-<!--
-**Gautham0901/Gautham0901** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Gautham 👋
 
-Here are some ideas to get you started:
+I build **agentic AI for the mainframe**. I'm an Associate Systems Engineer at **Tata Consultancy Services**, working on the Mainframe Modernization Strategic Initiative. That means LangGraph and LangChain agents that help engineers through the mainframe SDLC, and automated green-screen testing with py3270.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-I'm Gautham, a developer who loves building meaningful and practical solutions.
+I studied AI & ML at Rajalakshmi Engineering College (2025), and I still build computer vision and ML projects on the side.
 
-I enjoy working on AI, automation, and modern web applications.
+🌐 **Portfolio:** [gautham0901.github.io](https://gautham0901.github.io)
 
-My stack includes Python, Java, Flask, HTML/CSS, and tools like VS Code, Claude etc.,
+---
 
-I’m currently working on a Integrating GenAI in Mainframe SDLC and Learning Mainframe and Multi agent orchestration.
+### What I'm working on
 
-My previous bunch of cool projects — AI agents, recommendation systems, and campus-utility platforms.
+- 🤖 Multi-agent orchestration for the mainframe software lifecycle
+- 🖥️ Automated 3270 screen testing with py3270
+- 🏦 COBOL, CICS, DB2, VSAM and JCL on a retail banking application
 
+### Selected projects
 
-## 📫 How to reach me
+| Project | What it does | Built with |
+|---|---|---|
+| 🏆 [RECampus](https://github.com/Gautham0901/RECampus) | Campus platform with real-time chat, events, mentoring and AI recommendations. **1st place, HappyFox Hackathon 2025** | Flask, SQLite, JavaScript |
+| 🚶 [Pedestrian Detection](https://github.com/Gautham0901/Pedestrian-Detection-System) | Real-time pedestrian detection and tracking with explainable-AI views, heatmaps and dwell-time analytics | YOLOv10, DeepSORT, OpenCV |
+| 🛡️ [Spoofing Detection](https://github.com/Gautham0901/Spoofing_detection) | Tells a real face from a photo or screen, in real time | PyTorch, computer vision |
+| 💳 [Credit Risk Prediction](https://github.com/Gautham0901/Credit-Risk-Prediction) | Scores customers as good or bad credit risk, with the analysis behind it | scikit-learn, Streamlit |
+| 📬 [Gmail Processor](https://github.com/Gautham0901/Gmail-processor) | Applies your own rules to label Gmail and mark it read or unread | Gmail API, OAuth2, SQLite |
+| 🎵 [Ragam Identification](https://github.com/Gautham0901/Song-Recommendation-Project) | LSTM that predicts the Carnatic ragam of a musical phrase | Keras, LSTM |
 
-Email: gauthamkrishna0901@gmail.com
+### Tools I use
 
-LinkedIn: www.linkedin.com/in/gauthambgk
+**Mainframe:** COBOL (batch & online) · CICS · DB2 · VSAM · JCL
+**AI & agents:** Python · LangGraph · LangChain · PyTorch · scikit-learn · YOLO · OpenCV
+**Apps & data:** Flask · Streamlit · JavaScript · Java · SQL · Power BI
+
+### Find me
+
+📫 [gauthamkrishna0901@gmail.com](mailto:gauthamkrishna0901@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/gauthambgk) · 📷 Usually behind a camera when I'm not coding
